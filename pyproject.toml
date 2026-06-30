@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-security-harness"
+version = "0.1.0"
+description = "Red-team test harness + layered defenses for LLM-backed applications, mapped to the OWASP Top 10 for LLM Applications."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Kamalesh Karumuga" }]
+keywords = ["llm", "security", "owasp", "prompt-injection", "red-team", "ai-safety"]
+dependencies = []
+
+[project.optional-dependencies]
+openai = ["openai>=1.0"]
+anthropic = ["anthropic>=0.30"]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+llm-harness = "harness.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
