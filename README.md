@@ -1,5 +1,8 @@
 # LLM Application Security Test Harness
 
+![Architecture](docs/architecture.svg)
+
+
 A red-team test harness that probes an LLM-backed application for common attack
 vectors — **prompt injection, jailbreak, system-prompt extraction, and
 tool-abuse** — paired with **layered defenses** (input/output validation,
